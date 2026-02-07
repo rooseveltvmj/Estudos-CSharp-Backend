@@ -1,0 +1,14 @@
+/home/roosevelt/Documentos/EstudosC#/MeusEstudos/bin/Debug/net9.0/MeusEstudos
+/home/roosevelt/Documentos/EstudosC#/MeusEstudos/bin/Debug/net9.0/MeusEstudos.deps.json
+/home/roosevelt/Documentos/EstudosC#/MeusEstudos/bin/Debug/net9.0/MeusEstudos.runtimeconfig.json
+/home/roosevelt/Documentos/EstudosC#/MeusEstudos/bin/Debug/net9.0/MeusEstudos.dll
+/home/roosevelt/Documentos/EstudosC#/MeusEstudos/bin/Debug/net9.0/MeusEstudos.pdb
+/home/roosevelt/Documentos/EstudosC#/MeusEstudos/obj/Debug/net9.0/MeusEstudos.GeneratedMSBuildEditorConfig.editorconfig
+/home/roosevelt/Documentos/EstudosC#/MeusEstudos/obj/Debug/net9.0/MeusEstudos.AssemblyInfoInputs.cache
+/home/roosevelt/Documentos/EstudosC#/MeusEstudos/obj/Debug/net9.0/MeusEstudos.AssemblyInfo.cs
+/home/roosevelt/Documentos/EstudosC#/MeusEstudos/obj/Debug/net9.0/MeusEstudos.csproj.CoreCompileInputs.cache
+/home/roosevelt/Documentos/EstudosC#/MeusEstudos/obj/Debug/net9.0/MeusEstudos.dll
+/home/roosevelt/Documentos/EstudosC#/MeusEstudos/obj/Debug/net9.0/refint/MeusEstudos.dll
+/home/roosevelt/Documentos/EstudosC#/MeusEstudos/obj/Debug/net9.0/MeusEstudos.pdb
+/home/roosevelt/Documentos/EstudosC#/MeusEstudos/obj/Debug/net9.0/MeusEstudos.genruntimeconfig.cache
+/home/roosevelt/Documentos/EstudosC#/MeusEstudos/obj/Debug/net9.0/ref/MeusEstudos.dll
